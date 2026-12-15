@@ -27,8 +27,8 @@ questionnaire scoring, missingness conventions, or history aggregation. The
 new demo does not reproduce the complete longitudinal study or its findings.
 
 Methods implemented by standard scientific libraries are credited through
-dependencies, rather than claimed as newly invented algorithms. Source
-publication rights, collaborator attribution if applicable, and license
-selection require separate consideration before a public release. This local
-demonstration publishes no research results. The repository is initially
-uploaded privately.
+dependencies, rather than claimed as newly invented algorithms. This
+demonstration publishes no research results. Initially prepared privately, the
+repository was made public at Sean Qin's direction for portfolio review. No
+project-wide open-source license has been added; third-party rights and
+collaborator attribution remain distinct from these demonstration methods.

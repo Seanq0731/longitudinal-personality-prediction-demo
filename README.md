@@ -142,8 +142,9 @@ demo implementations. See `CONTRIBUTIONS.md`.
 No lab datasets, real identifiers, protected research outputs, or historical
 numerical findings are included. This is an adaptation of a selected workflow,
 not an archive of the original project or an independently audited authorship
-history. Public distribution permission and license selection remain separate
-from preparing this demonstration. The GitHub repository is initially private.
+history. Published as a portfolio demonstration at Sean Qin's direction. No
+project-wide open-source license has been added; third-party components retain
+their applicable licenses and rights.
 
 ## Tests
 
